@@ -33,6 +33,8 @@ The tuned ALS model and the DNN trained on its embeddings both substantially
 outperform the popularity baseline on rating-prediction error. Ranking metrics
 (MAP@100, NDCG@100) stay low across the board at this dataset size.
 
+![DNN training, validation, and test loss over epochs](assets/training_curves.png)
+
 ## Setup
 
 ```bash
