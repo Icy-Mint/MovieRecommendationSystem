@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+pyspark
+findspark
+gensim
+nltk
+implicit
+scipy
+tensorflow
+torch
+matplotlib
+seaborn

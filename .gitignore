@@ -1,0 +1,19 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# MovieLens data files (download separately, see README)
+ratings.csv
+movies.csv
+links.csv
+tags.csv
+training.csv
+validation.csv
+test.csv
+*.zip
+
+# Spark/local artifacts
+spark-*/
+spark-*.tgz
+metastore_db/
+derby.log
